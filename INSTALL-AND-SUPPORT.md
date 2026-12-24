@@ -1,4 +1,4 @@
-# Sanitized public reference - installation and support
+# Sanitized public reference — installation and support
 
 This guide applies only to the fictional examples and public-safe reference architecture. It does not apply to the production corpus. Do not access, obtain, copy, import or redistribute private records, victim-identifying material, restricted or unlawful source material, or unsupported allegations.
 
